@@ -3,7 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <title>Data Siswa</title>
-  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    table {
+      width: 70%;
+      margin: auto;
+      border-collapse: collapse;
+      background-color: white;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #2c7be5;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+  </style>
 </head>
 <body>
 
@@ -23,6 +55,23 @@
     </tbody>
   </table>
 
-  <script src="script.js"></script>
+  <script>
+    const students = [{"idx":0,"id":1,"nis":13489,"name":"AISYABILLA ANGGIA RAHMADHAN","class_id":"f2"},{"idx":1,"id":2,"nis":13494,"name":"ALFIRYNA  MAKRIFATULLAH ","class_id":"f2"},{"idx":2,"id":3,"nis":13498,"name":"ALTAFUNISA RAMADHANTI ","class_id":"f2"},{"idx":3,"id":4,"nis":13499,"name":"ALUNA AZALIA SHABIRA","class_id":"f2"},{"idx":4,"id":5,"nis":13514,"name":"ANGGITA EKA FAUZZAHRAH ","class_id":"f2"},{"idx":5,"id":6,"nis":13554,"name":"BAGASKARA ARYA WIRA WIDAYAKA ","class_id":"f2"},{"idx":6,"id":7,"nis":13594,"name":"DEVIKA FAIZA NUZULA ","class_id":"f2"},{"idx":7,"id":8,"nis":13618,"name":"FABIAN DZAKY ADRIANO","class_id":"f2"},{"idx":8,"id":9,"nis":13622,"name":"FAIZ AGNIN FARREL DESTIAWAN ","class_id":"f2"},{"idx":9,"id":10,"nis":13628,"name":"FANY RIZQIA ANGGARI PUTRI","class_id":"f2"},{"idx":10,"id":11,"nis":13648,"name":"GADING ANGGUN LINTANG WIDJAYA","class_id":"f2"},{"idx":11,"id":12,"nis":13668,"name":"INSYIRA ISKARIMA","class_id":"f2"},{"idx":12,"id":13,"nis":13691,"name":"KEISYA AURA BERLIANA PUTRI ","class_id":"f2"},{"idx":13,"id":14,"nis":13725,"name":"MARCELLO JOVAN SIMBOLON ","class_id":"f2"},{"idx":14,"id":15,"nis":13735,"name":"MOCH. FAHRI ALFAT SAYUTI","class_id":"f2"},{"idx":15,"id":16,"nis":13740,"name":"MORINA NINO KAUSE","class_id":"f1"},{"idx":16,"id":17,"nis":13720,"name":"MUHAMMAD MUFID ALAUDIN","class_id":"f2"},{"idx":17,"id":18,"nis":13771,"name":"NADIA KUSUMA NANDA ","class_id":"f2"},{"idx":18,"id":19,"nis":13781,"name":"NAJWA DESWITA PARAHITA ","class_id":"f2"},{"idx":19,"id":20,"nis":13782,"name":"NAJWA KHANIA SALSABILA","class_id":"f2"},{"idx":20,"id":21,"nis":13784,"name":"NATASYA SEPFIRA RAMADHANI SOEGIHARTO","class_id":"f2"},{"idx":21,"id":22,"nis":13796,"name":"NAYLA ZAHROTUSSYITA","class_id":"f2"},{"idx":22,"id":23,"nis":13808,"name":"NURANIYYAH NAURAH TSURAYYA","class_id":"f2"},{"idx":23,"id":24,"nis":13816,"name":"PUTRI AULIA","class_id":"f2"},{"idx":24,"id":25,"nis":13825,"name":"RAFEL AKHBAR OCTAVIAN ","class_id":"f2"},{"idx":25,"id":26,"nis":13843,"name":"RIDWAN PRASETYO ","class_id":"f2"},{"idx":26,"id":27,"nis":13848,"name":"SABIAN PUTRI SANUBARI ISYONO ","class_id":"f2"},{"idx":27,"id":28,"nis":13862,"name":"SHIDQI 'ARIF RIZQULLAH ","class_id":"f2"},{"idx":28,"id":29,"nis":13864,"name":"SHINTIA DWI PUSPITA ","class_id":"f2"},{"idx":29,"id":30,"nis":13866,"name":"SILVIA RAHMAWATI","class_id":"f2"},{"idx":30,"id":31,"nis":13867,"name":"SINTA OGISTA SARI ","class_id":"f2"},{"idx":31,"id":32,"nis":13870,"name":"SULTAN YUNANDAR MUDA SOMBOLINGGI","class_id":"f2"},{"idx":32,"id":33,"nis":13909,"name":"TARANG JAGAD PANDITO","class_id":"f2"},{"idx":33,"id":34,"nis":13878,"name":"THALITA KUSNANDA CONCETTA ","class_id":"f2"}];
+    
+    const tbody = document.getElementById("data-siswa");
+
+    students.forEach((student, index) => {
+      const row = document.createElement("tr");
+
+      row.innerHTML = `
+        <td>${index + 1}</td>
+        <td>${student.nis}</td>
+        <td>${student.name}</td>
+        <td>${student.class_id}</td>
+      `;
+
+      tbody.appendChild(row);
+    });
+  </script>
 </body>
 </html>
